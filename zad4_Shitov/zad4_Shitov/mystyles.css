@@ -1,0 +1,61 @@
+﻿^contentpage {
+    background-color: lightcyan;
+}
+
+stacklayout {
+    margin: 15;
+    padding: 10;
+}
+
+label {
+    font-family: Arial, sans-serif;
+}
+
+#welcomeUserLabel {
+    font-size: 18;
+    font-weight: bold;
+    color: #2980b9;
+    text-align: center;
+    margin-bottom: 15;
+}
+
+entry {
+    background-color: white;
+    border-color: #3498db;
+    border-width: 1;
+    padding: 8;
+    font-size: 14;
+}
+
+slider {
+    margin: 10;
+}
+
+button {
+    background-color: #27ae60;
+    color: white;
+    font-size: 16;
+    font-weight: bold;
+    border-radius: 10;
+    margin: 10;
+    padding: 10;
+}
+
+.monthlyResult {
+    font-size: 24;
+    font-weight: bold;
+    color: #2980b9;
+    text-align: center;
+}
+
+.totalResult {
+    font-size: 18;
+    font-weight: bold;
+    color: #27ae60;
+}
+
+.overpaymentResult {
+    font-size: 18;
+    font-weight: bold;
+    color: #e74c3c;
+}

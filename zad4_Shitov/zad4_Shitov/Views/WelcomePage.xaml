@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zad4_Shitov.Views.WelcomePage"
+             Title="Добро пожаловать">
+
+    <ContentPage.Resources>
+        <StyleSheet Source="/mystyles.css" />
+    </ContentPage.Resources>
+
+    <StackLayout>
+
+        <Label x:Name="welcomeLabel" 
+               Text="Кредитный калькулятор" 
+               FontSize="28" 
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+               Margin="0,0,0,30"/>
+
+        <Label Text="Пожалуйста, введите вашу фамилию для входа"
+               HorizontalOptions="Center"
+               Margin="0,0,0,20"/>
+
+        <Label Text="Фамилия пользователя:"/>
+
+        <Entry x:Name="SurnameEntry" 
+               Placeholder="Введите вашу фамилию"/>
+
+        <Label x:Name="ErrorLabel" 
+               Text="" 
+               TextColor="Red"
+               FontSize="12"/>
+
+        <Button x:Name="SignInButton" 
+                Text="SIGN IN" 
+                Clicked="OnSignInClicked"/>
+
+    </StackLayout>
+</ContentPage>

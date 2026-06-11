@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+    <ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zad4_Shitov.Views.LoanCalculatorPage"
+             Title="Кредитный калькулятор">
+
+        <ContentPage.Resources>
+        <StyleSheet Source="/mystyles.css" />
+    </ContentPage.Resources>
+
+        <ScrollView>
+            <StackLayout Padding="20" Spacing="15">
+
+                <!-- Приветственная метка (будет стилизована через #welcomeUserLabel) -->
+                <Label x:Name="WelcomeUserLabel" 
+                   StyleId="welcomeUserLabel"
+                   Text=""
+                   HorizontalOptions="Center"/>
+
+                <Label Text="Сумма кредита:" FontSize="Medium"/>
+                <Entry x:Name="SumEntry" 
+                   Keyboard="Numeric" 
+                   Placeholder="Введите сумму (₽)"/>
+
+                <Label Text="Срок (месяцев):" FontSize="Medium"/>
+                <Entry x:Name="TermEntry" 
+                   Keyboard="Numeric" 
+                   Placeholder="Введите срок"/>
+
+                <Label Text="Вид платежа:" FontSize="Medium"/>
+                <Picker x:Name="PaymentPicker" Title="Выберите тип платежа">
+                    <Picker.Items>
+                        <x:String>Аннуитетный</x:String>
+                        <x:String>Дифференцированный</x:String>
+                    </Picker.Items>
+                </Picker>
+
+                <Label Text="Процентная ставка:" FontSize="Medium"/>
+                <Slider x:Name="RateSlider" Minimum="0" Maximum="30" Value="15"/>
+                <Label x:Name="RateLabel" Text="15%" HorizontalOptions="Center"/>
+
+                <Button x:Name="CalculateButton" 
+                    Text="РАССЧИТАТЬ" 
+                    Clicked="OnCalculateClicked"/>
+
+                <Label Text="Ежемесячный платёж:" FontSize="Medium"/>
+                <Label x:Name="MonthlyResult" 
+                   Text="—" 
+                   StyleClass="monthlyResult"/>
+
+                <Label Text="Общая сумма:" FontSize="Medium"/>
+                <Label x:Name="TotalResult" 
+                   Text="—" 
+                   StyleClass="totalResult"/>
+
+                <Label Text="Переплата:" FontSize="Medium"/>
+                <Label x:Name="OverpaymentResult" 
+                   Text="—" 
+                   StyleClass="overpaymentResult"/>
+            <Button x:Name = "ExchangeRatesButton" 
+                    StyleId="exchangeRatesButton"
+                    Text="Курсы валют" 
+                    Clicked="OnExchangeRatesClicked"
+                    BackgroundColor="#3498db"
+                    TextColor="White"
+                    Margin="0,20,0,0"/>
+
+        </StackLayout>
+        </ScrollView>
+    </ContentPage>
